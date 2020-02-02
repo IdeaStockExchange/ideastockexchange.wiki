@@ -1,7 +1,5 @@
 Welcome to the ideastockexchange wiki!
 
-Welcome to the ideastockexchange wiki!
-
 # First a few definitions.
 * Pragmatic Democracy: the best policies are those that the community of inquirers eventually determine to be most effective, if the community of inquirers are sufficiently educated, intelligent, unbiased and have sufficient time, organization, and resources to carry out their inquiries. Most effective policies are identified as those that have the most evidence that they will have higher benefits and lower costs and risk.
 * Deliberative Democracy: political decisions should be the product of fair and reasonable analysis and debate among citizens . 
